@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131f">
+  <meta name="description" content="Mahdi Khamisu is a front-end developer building responsive websites and clear, user-friendly interfaces.">
+  <title>Mahdi Khamisu | Front-End Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="mahdi.css">
+  <script src="mahdi.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Mahdi Khamisu, home">MK<span>.</span></a>
+    <button class="menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="menu">
+      <span class="menu-icon" aria-hidden="true"></span>
+    </button>
+    <nav id="menu" class="site-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact" class="nav-cta">Let’s talk <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-wrap" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="availability-dot"></span> Front-end developer</p>
+        <h1>I build responsive websites that help businesses <span>connect with customers.</span></h1>
+        <p class="hero-intro">I create clean, user-friendly interfaces with HTML, CSS, and JavaScript. I’m currently learning React, Next.js, and TypeScript.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#contact">Start a project <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="hero-note">Based in [your location] · Open to new opportunities</p>
+      </div>
+      <div class="hero-card" aria-label="Technologies and focus">
+        <div class="card-top"><span>MY APPROACH</span><span class="card-mark" aria-hidden="true">✳</span></div>
+        <div class="orbit" aria-hidden="true"><span class="orbit-center">MK</span><i class="orbit-node node-one">&lt;/&gt;</i><i class="orbit-node node-two">✦</i><i class="orbit-node node-three">UI</i></div>
+        <div class="hero-card-bottom"><strong>Thoughtful design.</strong><strong>Careful code.</strong><p>Building for people and every screen they use.</p></div>
+      </div>
+    </section>
+
+    <section id="about" class="section-wrap section-block">
+      <div class="section-heading"><p class="eyebrow">A little about me</p><h2>Good websites make things feel easier.</h2></div>
+      <div class="about-copy">
+        <p>I’m Mahdi, an early-career front-end developer focused on building responsive websites and clear, easy-to-use interfaces.</p>
+        <p>I work with HTML, CSS, and JavaScript, and I’m expanding my skills with React, Next.js, and TypeScript. I care about readable layouts, accessibility, and making each page work well on every screen.</p>
+        <p>I’m open to projects where I can help turn an idea or design into a polished website.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section-wrap section-block">
+      <div class="section-heading"><p class="eyebrow">What I work with</p><h2>Skills &amp; tools</h2></div>
+      <div class="skill-grid">
+        <article class="skill-card"><span class="card-number">01</span><h3>Front-end</h3><p>Building responsive, accessible pages with a focus on clear structure and maintainable code.</p><ul class="tag-list"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul></article>
+        <article class="skill-card"><span class="card-number">02</span><h3>Design &amp; layout</h3><p>Shaping readable interfaces with considered spacing, typography, and mobile-first layouts.</p><ul class="tag-list"><li>UI design</li><li>Responsive design</li><li>Accessibility</li></ul></article>
+        <article class="skill-card"><span class="card-number">03</span><h3>Growing my toolkit</h3><p>Learning modern tools to build more interactive, component-based experiences.</p><ul class="tag-list"><li>React</li><li>Next.js</li><li>TypeScript</li></ul></article>
+      </div>
+    </section>
+
+    <section id="projects" class="section-wrap section-block">
+      <div class="section-heading project-heading"><div><p class="eyebrow">Selected work</p><h2>Projects</h2></div><p class="section-aside">A few examples of what I’m building and learning.</p></div>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" aria-pressed="true" data-filter="all">All</button>
+        <button type="button" aria-pressed="false" data-filter="web">Websites</button>
+        <button type="button" aria-pressed="false" data-filter="react">React</button>
+        <button type="button" aria-pressed="false" data-filter="design">Design</button>
+      </div>
+      <div class="project-grid">
+        <article class="project-card" data-category="web"><div class="project-art art-web"><span>01 / WEB</span><div class="mini-window"><i></i><i></i><i></i><b>Build something clear.</b><small>Thoughtful pages for real people.</small></div></div><div class="project-info"><p class="project-type">WEBSITE · HTML / CSS / JS</p><h3>Business website</h3><p>A responsive website concept designed to explain a service and make it easy to get in touch.</p><a class="project-link" href="#contact">Add project link <span aria-hidden="true">↗</span></a></div></article>
+        <article class="project-card" data-category="react"><div class="project-art art-react"><span>02 / REACT</span><div class="task-card"><b>Today</b><small>Make progress, one task at a time.</small><i>✓ &nbsp; Plan the next step</i><i>○ &nbsp; Keep learning</i></div></div><div class="project-info"><p class="project-type">APP · REACT</p><h3>Simple task tracker</h3><p>An interface concept for organizing everyday tasks and keeping priorities visible.</p><a class="project-link" href="#contact">Add project link <span aria-hidden="true">↗</span></a></div></article>
+        <article class="project-card" data-category="design"><div class="project-art art-design"><span>03 / DESIGN</span><div class="design-sheet"><div></div><b>Less clutter.<br>More clarity.</b><small>LAYOUT STUDY — 2026</small></div></div><div class="project-info"><p class="project-type">UI STUDY · DESIGN</p><h3>Landing page concept</h3><p>A visual exploration of a focused landing page with a clear message and strong hierarchy.</p><a class="project-link" href="#contact">Add case study <span aria-hidden="true">↗</span></a></div></article>
+      </div>
+      <p class="editor-note">Replace these sample concepts with your real projects, screenshots, and links when they’re ready.</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-wrap contact-layout"><div><p class="eyebrow">Have a project in mind?</p><h2>Let’s make something useful.</h2><p class="contact-intro">Tell me a little about what you need. The form will prepare an email for you to send.</p></div>
+        <form id="form" novalidate>
+          <label for="name">Your name</label><input id="name" name="name" autocomplete="name" required>
+          <label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required>
+          <label for="message">Project details</label><textarea id="message" name="message" rows="4" required></textarea>
+          <button class="button button-primary" type="submit">Prepare email <span aria-hidden="true">↗</span></button>
+          <p id="status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap"><a class="brand" href="#top">MK<span>.</span></a><p>© <span id="year"></span> Mahdi Khamisu</p><div class="footer-links"><a href="[your GitHub URL]" <i class="fa-brands fa-github"></i>>GitHub</a><a href="[your LinkedIn URL]">LinkedIn</a><a href="mailto:your@email.com">Email</a></div></footer>
+</body>
+</html>
+
+
+
